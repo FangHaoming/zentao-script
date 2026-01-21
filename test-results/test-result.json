@@ -1,0 +1,31 @@
+{
+  "status": "failed",
+  "error": "网站返回 403 Forbidden 错误，无法访问登录页面。这是由于网络层面的访问限制：1) 目标网站 (https://task-pre.renderbus.com/sso) 可能有 IP 白名单限制；2) 网站可能是内部系统，需要通过公司内网或 VPN 访问；3) 网站的 WAF/防火墙阻止了来自云服务器的访问。经 curl 测试确认，同样返回 403 错误，排除了 Playwright 配置问题。",
+  "screenshots": [
+    "/workspace/test-results/screenshots/01-login-page.png"
+  ],
+  "tracePath": null,
+  "summary": "登录功能测试失败 - 无法访问目标网站。执行环境（云服务器）的 IP 地址被目标网站的访问控制策略阻止，返回 HTTP 403 Forbidden 错误。建议：在能够正常访问该网站的网络环境中重新执行测试。",
+  "testDetails": {
+    "testCase": "登录功能测试",
+    "targetUrl": "https://task-pre.renderbus.com/sso",
+    "plannedSteps": [
+      "1. 打开页面 https://task-pre.renderbus.com/sso",
+      "2. 输入用户名 longchangkun",
+      "3. 输入密码 Lck123456",
+      "4. 勾选'我已阅读并同意'复选框",
+      "5. 点击'登录'按钮"
+    ],
+    "executedSteps": [
+      "1. 打开页面 - 失败 (403 Forbidden)"
+    ],
+    "expectedResult": "登录成功，跳转到首页 https://task-pre.renderbus.com/",
+    "actualResult": "无法访问登录页面，服务器返回 403 Forbidden"
+  },
+  "environment": {
+    "browser": "Chromium (Playwright)",
+    "playwrightVersion": "1.52.0",
+    "executionTime": "2026-01-21T01:43:44Z",
+    "testedWith": ["Playwright standard", "Playwright with stealth plugin", "curl"]
+  }
+}
