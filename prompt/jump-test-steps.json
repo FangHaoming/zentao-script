@@ -1,0 +1,11 @@
+[
+  {"type": "navigate", "url": "https://task-pre.renderbus.com/sso"},
+  {"type": "fill", "role": "textbox", "name": "主账号用户名/手机号/邮箱", "value": "longchangkun"},
+  {"type": "fill", "role": "textbox", "name": "登录密码", "value": "Lck123456"},
+  {"type": "click", "role": "checkbox", "name": "我已阅读并同意"},
+  {"type": "click", "role": "button", "name": "登录"},
+  {"type": "wait"},
+  {"type": "assert", "url": "https://task-pre.renderbus.com/"},
+  {"type": "click", "name": "云制作", "ref": "e146"},
+  {"type": "assert", "url": "https://task-pre.renderbus.com/desktop"}
+]
