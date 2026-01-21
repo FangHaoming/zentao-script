@@ -1,0 +1,77 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - banner [ref=e4]:
+      - link "renderbus瑞云渲染，用技术定义云渲染标准" [ref=e6] [cursor=pointer]:
+        - /url: https://www.renderbus.com/
+        - img "renderbus瑞云渲染，用技术定义云渲染标准" [ref=e7]
+      - generic [ref=e14] [cursor=pointer]: 中
+    - main [ref=e15]:
+      - img "2025首充活动上线" [ref=e17]
+      - generic [ref=e18]:
+        - generic [ref=e22]:
+          - generic [ref=e23]:
+            - generic [ref=e24]: 微信扫码登录
+            - generic [ref=e25]: 使用微信扫一扫 下方二维码登录
+            - img [ref=e27]
+          - generic [ref=e29]:
+            - generic [ref=e31] [cursor=pointer]:
+              - generic [ref=e32]: 主账号
+              - generic [ref=e33]: 子账号
+            - generic [ref=e34]:
+              - generic [ref=e36]:
+                - img [ref=e37]
+                - paragraph [ref=e40]: 用户名或密码错误
+              - generic [ref=e41]:
+                - generic [ref=e43]:
+                  - img [ref=e45]
+                  - textbox "主账号用户名/手机号/邮箱" [ref=e47]: longchangkun
+                - generic [ref=e49]:
+                  - img [ref=e51]
+                  - textbox "登录密码" [ref=e54]: Lck123456
+                  - img [ref=e56] [cursor=pointer]
+                - generic [ref=e58] [cursor=pointer]:
+                  - generic [ref=e59]:
+                    - checkbox "5天内自动登录" [ref=e60]
+                    - generic [ref=e61]: 5天内自动登录
+                  - link "忘记密码" [ref=e62]:
+                    - /url: /sso/forget-password
+                - button "登录" [ref=e64] [cursor=pointer]:
+                  - generic [ref=e65]: 登录
+                - link "注册账号" [ref=e67] [cursor=pointer]:
+                  - /url: /sso/register
+                - generic [ref=e68]:
+                  - paragraph [ref=e69]: 其他登录方式
+                  - generic [ref=e70]:
+                    - img [ref=e71] [cursor=pointer]
+                    - img [ref=e74] [cursor=pointer]
+          - generic [ref=e78] [cursor=pointer]:
+            - checkbox "我已阅读并同意《Renderbus平台用户服务协议》和《隐私保护声明》" [checked] [ref=e79]
+            - generic [ref=e80]:
+              - text: 我已阅读并同意
+              - link "《Renderbus平台用户服务协议》" [ref=e81]:
+                - /url: https://www.renderbus.com/support-new/xrxz/fwtkyts/yhfwxy/
+              - text: 和
+              - link "《隐私保护声明》" [ref=e82]:
+                - /url: https://www.renderbus.com/support-new/xrxz/fwtkyts/ysbhsm/
+        - paragraph [ref=e84]:
+          - generic [ref=e85]:
+            - text: © 2026 深圳市瑞云科技有限公司 粤ICP备2025360871号
+            - text: 中华人民共和国增值电信业务经营许可证编号：合字 B1-20200125
+  - iframe [ref=e87]:
+    - generic [ref=f1e2]:
+      - generic [ref=f1e4]:
+        - generic [ref=f1e5]: 安全验证
+        - generic:
+          - img [ref=f1e8]
+          - generic [ref=f1e13]: 返回
+      - generic:
+        - option
+      - generic [ref=f1e14]:
+        - generic [ref=f1e17]: 拖动下方滑块完成拼图
+        - generic [ref=f1e22]:
+          - img "feedback" [ref=f1e25] [cursor=pointer]
+          - img "refresh" [ref=f1e28] [cursor=pointer]
+```
