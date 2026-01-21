@@ -1,0 +1,12 @@
+[
+  {
+    "type": "click",
+    "role": "link",
+    "name": "云制作",
+    "target": "左侧导航栏的云制作链接"
+  },
+  {
+    "type": "assert",
+    "url": "https://task-pre.renderbus.com/desktop"
+  }
+]
